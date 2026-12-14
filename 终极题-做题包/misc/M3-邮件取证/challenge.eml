@@ -1,0 +1,27 @@
+Content-Type: multipart/mixed; boundary="===============6970851617213022593=="
+MIME-Version: 1.0
+From: boss@corp.local <Boss>
+To: alice@corp.local
+Subject: =?utf-8?b?Rlc6IOacuuWvhumZhOS7tiAodXJnZW50KQ==?=
+Date: Fri, 30 Oct 2026 20:54:36 +0800
+Message-ID: <179336487648.1205181.5774318032220831671@corp.local>
+X-Secret-Hint: zip password: hunan2026
+
+--===============6970851617213022593==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+QWxpY2UsCgrpmYTku7bph4zmmK/kvaDopoHnmoTkuJzopb/jgIIKCkJvc3MK
+
+--===============6970851617213022593==
+Content-Type: application/zip
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="secret.zip"
+
+UEsDBBQAAAAIANKmXl3RIhmpGAAAABYAAAAIAAAAZmxhZy50eHRLy0lMrzbONTHMiU8zKDLOKzZM
+Lq7lAgBQSwECFAMUAAAACADSpl5d0SIZqRgAAAAWAAAACAAAAAAAAAAAAAAAgAEAAAAAZmxhZy50
+eHRQSwUGAAAAAAEAAQA2AAAAPgAAAAAA
+
+--===============6970851617213022593==--

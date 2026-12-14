@@ -1,0 +1,24 @@
+# ===== 只上传文件夹：忽略根目录下所有散文件（txt / zip / html 等）=====
+/*
+!*/
+!/.gitignore
+
+# ===== 一、明确不要上传的题目/资料（你指定的 6 项）=====
+/dasctf决赛下午场赛部分题目及解析/
+/dasctf_决赛_下午场/
+/dasctf_初赛/
+/AWD练习/
+/dasctf初赛部分题目及解析/
+2026-10-01-traffic-analysis-exercise.pcap
+
+# ===== 二、剩余文件夹中没有 wp.md（writeup）的，留在本地不上传 =====
+/NSSCTF_awdp/
+/\[BUUCTF\]一路到底/
+/\[BUUCTF\]真的很杂/
+/\[BUUCTF\]简单注册器/
+/\[BUUCTF\]老照片中的密码/
+/\[MRCTF2020\]Hello_ misc/
+/\[MRCTF2020\]千层套路/
+/\[NewStarCTF 公开赛赛道\]Whats HTTP/
+/\[安徽省赛 2021\]misc签到/
+/\[安洵杯 2019\]easy misc/

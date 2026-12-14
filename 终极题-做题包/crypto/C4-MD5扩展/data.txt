@@ -1,0 +1,4 @@
+secret_len = 8
+message = user=guest&role=user&expire=2026-12-31
+mac = 64c48eb494a3700ea121f4de31035952
+append = &role=admin
