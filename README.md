@@ -1,2 +1,34 @@
 # Solve_to_CTF
-CTF解题之wp，主要是BUUCTF。
+本仓库存放 CTF 的各项解密wp，记录解题过程。
+- 2026-12-14 题目如下：
+  - BUUCTF-梅花香之苦寒来
+  - [ACTF新生赛2020]crypto-rsa3
+  - [ACTF新生赛2020]easyre
+  - ACTF新生赛2020]明文攻击
+  - [AFCTF2018]可怜的RSA
+  - [BJDCTF2020]RSA
+  - [BJDCTF2020]rsa_output
+  - [BSidesCF 2019]Kookie
+  - [BUUCTF]HAVE_FUN
+  - [BUUCTF]RSA & what
+  - [BUUCTF]rsa2
+  - [BUUCTF]yxx
+  - [BUUCTF]后门查杀
+  - [BUUCTF异性相吸
+  - [DASCTF X GFCTF 2022十月挑战赛！]pycode
+  - [DASCTF八月挑战赛]py
+  - [GWCTF 2019]pyre
+  - [NCTF2019]babyRSA
+  - [NISACTF 2022]为什么我什么都看不见 
+  - [NewStarCTF 2023 公开赛道]隐秘的图片
+  - [NewStarCTF 公开赛赛道]Pyre
+  - [RoarCTF2019]babyRSA
+  - [UTCTF2020]basic-forensics
+  - [VNCTF2022公开赛]BabyMaze
+  - [WUSTCTF2020]find_me
+  - [watevrCTF 2019]ECC-RSA
+  - [watevrCTF 2019]Evil Cuteness
+  - [watevrCTF 2019]Repyc
+  - 粽子的来历
+  - 终极题-做题包
+  - 进阶题-做题包
